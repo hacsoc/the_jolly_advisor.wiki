@@ -1,5 +1,12 @@
 Please take note of the following sections if you're contributing to the Jolly Advisor.
 
+## Table of Contents
+- [Getting Started](#getting-started)
+- [Git Workflow](#git-workflow)
+- [Guard and TDD](#guard-and-tdd)
+- [Testing](#testing)
+- [Other Notes](#other-notes)
+
 ## Getting Started
 
 1. Clone: `git clone https://github.com/hacsoc/the_jolly_advisor.git`
