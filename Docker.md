@@ -2,13 +2,13 @@
 This is an expansion of what's on the Production wiki page.
 
 # Running locally
-Build the container  
+### Build the container  
 `docker build -t jolly_advisor .`
 
-Pull the postgres container  
+### Pull the postgres container  
 `docker pull postgres:latest`
 
-Create the env files  
+### Create the env files  
 jolly_env.env  
 ```
 THE_JOLLY_ADVISOR_DATABASE_USERNAME=user
@@ -25,21 +25,21 @@ POSTGRES_PASSWORD=password
 POSTGRES_USER=user
 ```  
 
-Create a directory for the postgres datasets
+### Create a directory for the postgres datasets
 
-Run the database (in the foreground)  
+### Run the database (in the foreground)  
 `docker run --rm --name jollypostgres --env-file=/full/path/to/jolly_postgres_env.env -v /full/path/to/postgres/save/location:/var/lib/postgresql/data/ postgres`
 
-Create the database  
+### Create the database  
 TODO: these instructions
 
-Migrate the database  
+### Migrate the database  
 TODO: these instructions
 
-Add the info from sis  
+### Add the info from sis  
 TODO: these instructions
 
-And run the actual app (again, in the foreground)  
+### And run the actual app (again, in the foreground)  
 `docker run --rm --name jolly --link jollypostgres:jollypostgres -p 3000:3000 --env-file=/full/path/to/jolly_env.env jolly_advisor`  
 
 If `docker --version` >= 1.3.0, you can enter a running container with `docker exec $container_name`.
