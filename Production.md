@@ -5,7 +5,7 @@ Using docker on docker.case.edu.  If you can login to the server, it means I tru
 NOTE: you need to add the commit [`33f6d9a3`](https://github.com/matthewbentley/the_jolly_advisor/commit/33f6d8a3cc89588a3b007dfea70c4470326f1a7f) for production to work.  Until this is merged into master, you can `git remote add matthew https://github.com/matthewbentley/the_jolly_advisor.git`, `git fetch matthew bentley:bentley`, `git cherry-pick 33f6d9a3`.
 
 ### Build
-Then `ssh acm@docker.case.edu`, `cd the_jolly_advisor`, fetch and checkout your branch w/ the proper patch, and `docker build -t jolly_advisor .`.  This will take a few minutes.
+`ssh acm@docker.case.edu`, `cd the_jolly_advisor`, fetch and checkout your branch w/ the proper patch, and `docker build -t jolly_advisor .`.  This will take a few minutes.
 
 ### Release
 There really is no release step.  The environment has already been set up.  For the future we should add some way to version the environment as well.
