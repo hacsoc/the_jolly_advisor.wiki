@@ -11,7 +11,7 @@ Everything needed for production is now merged into master.  If you break produc
 There really is no release step.  The environment has already been set up.  For the future we should add some way to version the environment as well.
 
 ### Test
-If you want to test before deploying for some reason, use `docker run --rm -i -t --link jollypostgres:jollypostgres --env-file /home/acm/case-acm-docker/jolly_env.env -p 3000:3000 jolly_advisor rails s -b 0.0.0.0 -p 3000`.  The test server will be available at docker.case.edu:3000.  Hit ctrl+c when you're done, and the container will destroy itself.
+If you want to test before deploying for some reason, use `docker run --rm -i -t --link jollypostgres:jollypostgres --env-file /home/acm/case-acm-docker/jolly_env.env -p 3000:3000 jolly_advisor rails s -b 0.0.0.0 -p 3000`.  The test server will be available at docker.case.edu:3000.  Hit ctrl+c when you're done, and the container will destroy itself.  Note that this will use the production database, so try not to break anything or somebody will yell at you.
 
 ### Run
 `cd ~/case-acm-docker/`, `sudo ./hosting.sh restart jolly`.  That's it.  It may take up to 5 minutes for the interface to become reachable again.
