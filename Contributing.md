@@ -62,6 +62,14 @@ We use [RSpec](http://betterspecs.org/) for our unit tests. They live the spec/ 
 We use [cucumber](https://github.com/cucumber/cucumber-rails) for our feature tests. They live
 in features/.
 
+### Running the Tests
+
+* `rake`: runs all specs and then all feature tests
+* `rake spec`: runs all specs
+  * `rspec [files]`: runs specific spec files. This is much faster than using `rake`.
+* `rake cucumber`: runs all feature tests
+  * `cucumber [files]`: runs specific feature files. Much faster than using `rake`.
+
 ### Travis-CI
 
 Travis CI will run tests when you submit a pull request, but if you're using TDD (see above), you can and should be running tests locally before submitting a pull request so you know your changes work.
