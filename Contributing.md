@@ -62,6 +62,13 @@ We use [RSpec](http://betterspecs.org/) for our unit tests. They live the spec/ 
 We use [cucumber](https://github.com/cucumber/cucumber-rails) for our feature tests. They live
 in features/.
 
+To get cucumber up and running:  
+`createdb the_jolly_advisor_test`  
+`rake db:test:prepare`
+
+Then run tests with  
+`rake cucumber`
+
 ### Running the Tests
 
 * `rake`: runs all specs and then all feature tests
