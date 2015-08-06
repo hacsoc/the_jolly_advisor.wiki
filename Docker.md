@@ -8,7 +8,7 @@ This is an expansion of what's on the Production wiki page.
 ### Pull the postgres container  
 `docker pull postgres:latest`
 
-### Create the env files  
+### Create the env files  alhost:8080/
 jolly_env.env  
 ```
 THE_JOLLY_ADVISOR_DATABASE_USERNAME=user
@@ -31,10 +31,13 @@ POSTGRES_USER=user
 `docker run --rm --name jollypostgres --env-file=/full/path/to/jolly_postgres_env.env -v /full/path/to/postgres/save/location:/var/lib/postgresql/data/ postgres`
 
 ### Create the database  
-TODO: these instructions
+`docker exec jollypostgres su postgres sh -c "createdb the_jolly_advisor_production"`
 
 ### Migrate the database  
-TODO: these instructions
+`docker run --rm --link jollypostgres:jollypostgres --env-file=/full/path/to/jolly_env.env jolly_advisor rake db:migrate`
+
+### Precompile assests
+`docker run --rm --link jollypostgres:jollypostgres --env-file=/full/path/to/jolly_env.env jolly_advisor rake assets:precompile`
 
 ### Add the info from sis  
 TODO: these instructions
