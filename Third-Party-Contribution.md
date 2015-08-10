@@ -1,0 +1,1 @@
+Favicon provided by [Free Favicon](http://www.freefavicon.com/freefavicons/business/iconinfo/graduation-cap-152-190967.html).
