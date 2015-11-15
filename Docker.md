@@ -40,6 +40,7 @@ POSTGRES_USER=user
 `docker run --rm --link jollypostgres:jollypostgres --env-file=/full/path/to/jolly_env.env jolly_advisor rake assets:precompile`
 
 ### Add the info from sis  
+`docker run --link jollypostgres:jollypostgres --rm ---env-file=/full/path/to/jolly_env.env jolly_advisor rake import:data_dump`
 TODO: these instructions
 
 ### And run the actual app (again, in the foreground)  
