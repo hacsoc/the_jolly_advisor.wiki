@@ -12,7 +12,7 @@ Please take note of the following sections if you're contributing to the Jolly A
 1. Clone: `git clone https://github.com/hacsoc/the_jolly_advisor.git`
 1. New branch: `git checkout -b my-branch`
 1. Install rvm: https://rvm.io
-1. Switch to Ruby 2.2.3 `rvm install 2.2.3`
+1. Switch to Ruby 2.3.0 `rvm install 2.3.0`
 1. Install bundle: `gem install bundler`
 1. Install postgres; setup postgres; create database
   1. `su - postgres; createuser --interactive` use your system username when it asks for role to add
