@@ -19,6 +19,11 @@ Please take note of the following sections if you're contributing to the Jolly A
   1. `createdb the_jolly_advisor_development`
 1. `cd /path/to/the_jolly_advisor`
 1. Install gems: `bundle`
+  - You may run in to problems with `libv8` or `therubyracer`. To get around this, try doing the following:
+    1. `gem install libv8 -v [VERSION] -- --with-system-v8`
+    1. `gem install therubyracer -v [VERSION] -- --with-system-v8`
+       - Also, [this](http://stackoverflow.com/questions/23536893/therubyracer-gemextbuilderror-error-failed-to-build-gem-native-extension/36271579#36271579) is apparently another option.
+    1. Finally, `bundle` to get the rest of the gems.
 1. Migrate db: `rake db:migrate` this might take a few minutes
 1. Open rails console; get SIS data
   1. `rails c`
