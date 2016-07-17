@@ -14,9 +14,10 @@ Please take note of the following sections if you're contributing to the Jolly A
 1. Install rvm: https://rvm.io
 1. Switch to Ruby 2.3.0 `rvm install 2.3.0`
 1. Install bundle: `gem install bundler`
-1. Install postgres; setup postgres; create database
+1. Install postgres; setup postgres; create database. This is platform specific. Next:
   1. `su - postgres; createuser --interactive` use your system username when it asks for role to add
   1. `createdb the_jolly_advisor_development`
+  1. `exit`
 1. `cd /path/to/the_jolly_advisor`
 1. Install gems: `bundle`
   - You may run in to problems with `libv8` or `therubyracer`. To get around this, try doing the following:
